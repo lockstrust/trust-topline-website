@@ -1,7 +1,7 @@
 /* TRUST TOPLINE website configuration.
    Business contact information and supplied homepage slideshow videos.
 */
-const SITE_CONFIG = {
+window.SITE_CONFIG = {
   email: "lockstrust@gmail.com",
   phoneDisplay: "+91 98219 77565",
   phoneDigits: "919821977565",

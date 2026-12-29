@@ -1,5 +1,5 @@
 /* TRUST TOPLINE catalogue data extracted from the supplied 30-page PDF. */
-const PRODUCTS = [
+window.PRODUCTS = [
   {
     "id": "tri-bolt",
     "name": "Tri-Bolt",
